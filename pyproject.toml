@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tpcw-report-to-calc"
+version = "0.1.0"
+description = "Generate a single-sheet workbook for viewing TPC-W reports in LibreOffice Calc."
+requires-python = ">=3.10"
+dependencies = [
+  "beautifulsoup4>=4.12,<5",
+  "openpyxl>=3.1,<4",
+  "Pillow>=10,<12",
+]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]

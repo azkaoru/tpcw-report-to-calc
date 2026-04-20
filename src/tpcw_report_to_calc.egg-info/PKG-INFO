@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: tpcw-report-to-calc
+Version: 0.1.0
+Summary: Generate a single-sheet workbook for viewing TPC-W reports in LibreOffice Calc.
+Requires-Python: >=3.10
+Requires-Dist: beautifulsoup4<5,>=4.12
+Requires-Dist: openpyxl<4,>=3.1
+Requires-Dist: Pillow<12,>=10
